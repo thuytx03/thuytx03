@@ -66,7 +66,7 @@ I build web platforms end to end: backends, frontends and AI-powered features, a
 | **Examdee & Examdee Organization** — AI exam and learning platform (AI VIETNAM) | Full-stack development of exam, learning and organization-management features | React, Next, Node.js, MongoDB |
 | **ECTeach** — English-learning platform for teachers (AI VIETNAM) | Full-stack development of teaching and learning features | Next, Node.js, MongoDB |
 | **SALEMALL** — CRM, CMS, chatbot & affiliate systems | Built and maintained CRM, CMS, chatbot and affiliate modules | Laravel, PHP, Node.js, React, Vue, Next, MySQL, MongoDB |
-| **Xthuy Social** — social platform | Co-founder; product and full-stack development | _(fill in)_ |
+| **[Xthuy Social](https://trinhxuanthuy.com/)** — portfolio & blog | Co-founder; product and full-stack development | _(fill in)_ |
 | **[Chuyện Đôi Ta](https://chuyendoita.vercel.app/)** — free online wedding invitations | Built and launched end to end: invitation templates, photo & message editor, sharing, guest RSVP tracking | Next, Vercel |
 | **[Bluemaster](https://github.com/thuytx03/bluemaster)** — open-source browser extension toolkit for Facebook | Built end to end: bulk & multi-URL media downloader (ZIP mode, retry/resume), UID scraper, friend/group clean-up, bulk inbox, multi-group posting, scheduled comments, token & cookie tools; light/dark themes, VI/EN | Plasmo (MV3), React, TypeScript, Tailwind CSS, Zustand |
 
