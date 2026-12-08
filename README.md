@@ -7,6 +7,7 @@ I build web platforms end to end: backends, frontends and AI-powered features, a
 - 🔭 Full Stack Engineer at **AI VIETNAM**: building AI education products **Examdee**, **Examdee Organization** and **ECTeach** (an English-learning platform for teachers).
 - 🚀 Co-founder of **Xthuy Social**.
 - 💌 Launched **[Chuyện Đôi Ta](https://chuyendoita.vercel.app/)**: a free online wedding-invitation site. Pick a template, add photos and your invitation, share via Zalo or Messenger and track guest RSVPs.
+- 🧰 Built **[Bluemaster](https://github.com/thuytx03/bluemaster)**: an open-source browser extension toolkit for Facebook: bulk media downloads, multi-URL downloads, UID scraping, bulk inbox messaging, token and cookie tools.
 <!-- - 💍 Building **[Ngày Chung Đôi](https://ngaychungdoi.com)**: an online wedding-invitation platform (coming soon). -->
 - 🐘 Started my career with PHP, and still have a soft spot for it.
 
@@ -67,6 +68,7 @@ I build web platforms end to end: backends, frontends and AI-powered features, a
 | **SALEMALL** — CRM, CMS, chatbot & affiliate systems | Built and maintained CRM, CMS, chatbot and affiliate modules | Laravel, PHP, Node.js, React, Vue, Next, MySQL, MongoDB |
 | **Xthuy Social** — social platform | Co-founder; product and full-stack development | _(fill in)_ |
 | **[Chuyện Đôi Ta](https://chuyendoita.vercel.app/)** — free online wedding invitations | Built and launched end to end: invitation templates, photo & message editor, sharing, guest RSVP tracking | Next, Vercel |
+| **[Bluemaster](https://github.com/thuytx03/bluemaster)** — open-source browser extension toolkit for Facebook | Built end to end: bulk & multi-URL media downloader (ZIP mode, retry/resume), UID scraper, friend/group clean-up, bulk inbox, multi-group posting, scheduled comments, token & cookie tools; light/dark themes, VI/EN | Plasmo (MV3), React, TypeScript, Tailwind CSS, Zustand |
 
 <!-- | **[Ngày Chung Đôi](https://ngaychungdoi.com)** — online wedding invitations (coming soon) | Invitation builder, guest RSVP, sharing | _(fill in)_ | -->
 
