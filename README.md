@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> · <a href="https://github.com/thuytx03/thuytx03/blob/main/README.vi.md">Tiếng Việt</a></p>
+
 # Hi, I'm Trinh Xuan Thuy 👋
 
 **Full Stack Engineer · PHP · Node.js · React · Next.js · Vue · AI EdTech · Hanoi, Vietnam**
