@@ -1,6 +1,6 @@
 # Hi, I'm Trinh Xuan Thuy 👋
 
-**Full Stack Engineer · PHP · Node.js · React · Vue · AI EdTech · Hanoi, Vietnam**
+**Full Stack Engineer · PHP · Node.js · React · Next.js · Vue · AI EdTech · Hanoi, Vietnam**
 
 I build web platforms end to end: backends, frontends and AI-powered features, across EdTech, e-commerce, CRM and social products.
 
